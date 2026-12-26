@@ -74,7 +74,6 @@ Fit the jumper only if the board is at the end of the CAN bus.
 
 **Board dimensions:** 62.5 × 57.5 mm
 
-**TOP:**
-![](images/pcb_top.png)
-**BOTTOM:**
-![](images/pcb_bottom.png)
+![TOP](images/pcb_top.png)
+
+![BOTTOM](images/pcb_bottom.png)
