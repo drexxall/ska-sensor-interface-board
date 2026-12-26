@@ -68,14 +68,14 @@ Fit the jumper only if the board is at the end of the CAN bus.
 
 ## Schematic
 
-[View schematic (PDF)](docs/Schematic.PDF)
+[View schematic (PDF)](Docs/Schematic.PDF)
 
 ## PCB Layout
 
 **Board dimensions:** 62.5 × 57.5 mm
 
 ### TOP
-![](images/pcb_top.png)
+![](Images/PCB_Top.png)
 
 ### BOTTOM
-![](images/pcb_bottom.png)
+![](Images/PCB_Bottom.png)
