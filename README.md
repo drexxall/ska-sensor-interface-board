@@ -26,19 +26,18 @@ The sensors send data to the Raspberry Pi Pico over I²C. The Pico communicates 
 |:---:|--------|
 | 1   | 5V     |
 | 2   | GND    |
-| 3   | CANH   |
-| 4   | CANL   |
+| 3   | CANL   |
+| 4   | CANH   |
 
 ### J3–J6 – I²C Sensors (4-pin)
 
 | Pin | Signal |
 |:---:|--------|
 | 1   | GND    |
-| 2   | 5V     |
+| 2   | 3V3     |
 | 3   | SDA    |
 | 4   | SCL    |
 
-> **Warning:** pin 2 supplies **5V**, while the Pico's I/O pins accept only 3.3V. Make sure your sensor module does not pull SDA/SCL above 3.3V.
 
 ### J7 – CAN Termination
 
